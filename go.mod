@@ -3,7 +3,7 @@ module github.com/UnitVectorY-Labs/ghaqueue
 go 1.27.0 // GOVERSION
 
 require (
-	github.com/charmbracelet/bubbles v1.0.0
+	github.com/charmbracelet/bubbles v1.0.1
 	github.com/charmbracelet/lipgloss v1.1.0
 	github.com/charmbracelet/x/ansi v0.11.9
 	github.com/muesli/termenv v0.16.0
